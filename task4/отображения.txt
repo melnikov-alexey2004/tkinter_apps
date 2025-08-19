@@ -1,0 +1,44 @@
+NAME: Отображение Жюлиа
+X: X ** 2 - Y ** 2 + a
+Y: 2 * X * Y + b
+PARAMS: a=-0.5, b=0.5
+
+NAME: Отображение 1
+X: X + Y + a*X*(1-X)
+Y: Y + a*X*(1-X)
+PARAMS: a=1.4
+
+NAME: Обратное к отображению 1
+X: X - Y
+Y: Y - a*(X-Y)*(1-X+Y)
+PARAMS: a=1.4
+
+NAME: Отображение Хенона
+X: 1 - a*X**2+Y
+Y: b*X
+PARAMS: a=1.4, b=0.3
+
+NAME: Отображение 2
+X: X + Y + a*X*(1-X)
+Y: Y + a*(1-X)*(X+Y)
+PARAMS: a=1.4
+
+NAME: Обратное к отображению 2
+X: -X**2*a + X*(a + 1) + Y
+Y: -X**2*a + X*(-Y*a + a) + Y*(a + 1)
+PARAMS: a=1.4
+
+NAME: Отображение 3
+X: X + Y + a*X*(1-X**2)
+Y: Y + a*X*(1-X**2)
+PARAMS: a=1.4
+
+NAME: Обратное к отображению 3
+X: -X**3*a + X*(a + 1) + Y
+Y: -X**3*a + X*a + Y
+PARAMS: a=1.4
+
+NAME: Отображение Икеда
+X: R + u * (X * cos(C1 - C3 / (1 + X * X + Y * Y)) - Y * sin(C1 - C3 / (1 + X * X + Y * Y)))
+Y: u * (X * sin(C1 - C3 / (1 + X * X + Y * Y)) + Y * cos(C1 - C3 / (1 + X * X + Y * Y)))
+PARAMS: R = 1.0, C1 = 0.4, u = 0.9, C3 = 6.0
